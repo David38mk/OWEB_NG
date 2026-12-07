@@ -1,9 +1,11 @@
-<div [ngClass]="klasi()">
+<div [ngClass]="kalsi()" *ngIf="vozac && vozac.points>250">
+    <!-- [ngClass]="klasi()" -->
     <ng-template role="alert" aria-level="1" aria-live="polite" #noImg>
         Slikata ja nemaaaaaaaaaa???!!!
     </ng-template>
 
-    <div role="heading" aria-level="2" [ngClass]="stilovi()">
+    <div role="heading" aria-level="2">
+        <!-- //[ngClass]="stilovi()" -->
         {{indks + "." + vozac?.name}}
     </div>
     <img width="300" *ngIf="vozac?.iconUrl; else noImg" [src]="vozac?.iconUrl" [attr.aria.label]="'Ova e slika od'+ vozac?.iconUrl">

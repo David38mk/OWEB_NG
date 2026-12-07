@@ -11,6 +11,12 @@ import { CommonModule } from '@angular/common';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
+  poramni(){
+    return{
+      'poramnuvanje':this
+    }
+  }
+
   onUpView() {
     console.log("print");
   }
